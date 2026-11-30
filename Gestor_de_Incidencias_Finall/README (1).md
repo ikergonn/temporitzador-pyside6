@@ -37,28 +37,64 @@ El resultat és una aplicació que utilitza la finestra dissenyada a Prova i la 
 
 ## 1. Com executar el projecte
 
-Per executar l'aplicació des de Windows amb PowerShell, primer cal situar-se a la carpeta principal del projecte i executar aquestes ordres:
+Per executar l'aplicació des de Windows amb PowerShell, primer cal situar-se a la carpeta principal del projecte.
+
+### 1.1. Crear l'entorn virtual
+
+Si és la primera vegada que s'executa el projecte, cal crear l'entorn virtual:
 
 ```powershell
 py -m venv .venv
+```
+
+### 1.2. Activar l'entorn virtual
+
+```powershell
 .\.venv\Scripts\Activate.ps1
+```
+
+### 1.3. Accedir a la carpeta de l'aplicació
+
+En aquest projecte, el paquet principal es troba dins de la carpeta `Gestor_de_Incidencias`. Per tant, cal entrar-hi:
+
+```powershell
+cd .\Gestor_de_Incidencias
+```
+
+### 1.4. Instal·lar les dependències
+
+Des de la carpeta principal del projecte, si encara no estan instal·lades, executar:
+
+```powershell
 python -m pip install --upgrade pip
 python -m pip install -r requirements-dev.txt
+```
+
+### 1.5. Executar l'aplicació
+
+Un cop activat l'entorn virtual i situats a la carpeta correcta, iniciar l'aplicació amb:
+
+```powershell
 python -m gestor_incidencies
 ```
 
-També es pot iniciar amb:
+També es pot iniciar mitjançant:
 
 ```powershell
 python -m gestor_incidencies.main
 ```
 
-Les dades de les incidències es guarden a:
+### 1.6. Emmagatzematge de les dades
+
+Les dades de les incidències es guarden al fitxer:
 
 `gestor_incidencies/data/incidents.json`
 
-La primera vegada que s'obre l'aplicació, es crea el fitxer amb tres incidències d'exemple que es troben a `gestor_incidencies/resources/incidents_seed.json`.
+La primera vegada que s'obre l'aplicació, es crea el fitxer amb tres incidències d'exemple que es troben a:
 
+`gestor_incidencies/resources/incidents_seed.json`
+
+Les dades es mantenen guardades entre les diferents execucions de l'aplicació.
 ## 2. Punt de partida
 
 Per començar vam utilitzar el projecte base que ens van proporcionar al curs (`GI_CodiBase.zip`), situat a `docs/INTERFICES/`.
