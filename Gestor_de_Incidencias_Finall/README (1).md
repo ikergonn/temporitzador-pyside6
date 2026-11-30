@@ -151,7 +151,7 @@ Hem mantingut les proves d'aquest component per comprovar que continua funcionan
 
 ---
 
-## 4. Part Main (Piero i Michelle)
+## 4. Part Main (Piero i Michelle i Iker)
 
 Aquesta part es va centrar en la finestra principal de l'aplicació i en el seu aspecte visual.
 
