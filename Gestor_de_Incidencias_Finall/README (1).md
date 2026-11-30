@@ -25,7 +25,7 @@ El resultat és una aplicació que utilitza la finestra dissenyada a Prova i la 
 1. Com executar el projecte
 2. Punt de partida
 3. Part d'Incidències (Thiago i Victor)
-4. Part Main (Piero i Michelle)
+4. Part Main (Piero i Michelle i Iker)
 5. Integració de les dues parts
 6. Estat de les millores del disseny
 7. Tecnologies i funcionament del projecte
